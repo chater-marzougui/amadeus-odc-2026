@@ -115,6 +115,7 @@ static Graph genMap(Rng& r, int forceN = 0) {
 typedef function<Act(const Graph&, const State&, int, Rng&)> BotFn;
 
 static bool setParam(W& w, Cfg& c, const string& k, double v) {
+    if (k == "J" || k == "NC" || k == "K" || k == "sp" || k == "pairs") return true;
     if (k == "own") w.own = v; else if (k == "margin") w.margin = v; else if (k == "cap") w.cap = v;
     else if (k == "danger") w.danger = v; else if (k == "opp") w.opp = v; else if (k == "vor") w.vor = v;
     else if (k == "tolw") w.tolw = v; else if (k == "distinct") w.distinct = v; else if (k == "lowtol") w.lowtol = v; else if (k == "pot") w.pot = v; else if (k == "units") w.units = v; else if (k == "press") w.press = v; else if (k == "waste") w.waste = v; else if (k == "choke") w.choke = v; else if (k == "endt") w.endt = v; else if (k == "endown") w.endown = v; else if (k == "k") w.k = v; else if (k == "c") w.c = v;
@@ -141,7 +142,7 @@ static BotFn makeBot(const string& spec) {
     if (name == "mm") {
         MMCfg mc; mc.w = cfg.w; stringstream s2(params); string tk;
         while (getline(s2, tk, ',')) { size_t e = tk.find('='); if (e == string::npos) continue; string k = tk.substr(0, e); double v = atof(tk.c_str() + e + 1);
-            if (k == "K") mc.K = (int)v; else if (k == "sp") mc.maxSp = (int)v; else if (k == "pairs") mc.maxPairs = (long long)v; }
+            if (k == "K") mc.K = (int)v; else if (k == "J") mc.J = (int)v; else if (k == "NC") mc.nashC = (int)v; else if (k == "sp") mc.maxSp = (int)v; else if (k == "pairs") mc.maxPairs = (long long)v; }
         return [mc](const Graph& g, const State& s, int me, Rng& r) { return mmBot(g, s, me, r, mc); };
     }
     if (name == "mine") return [cfg](const Graph& g, const State& s, int me, Rng& r) { return mineBot(g, s, me, r, cfg); };

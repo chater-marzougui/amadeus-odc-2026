@@ -41,3 +41,6 @@ Differences under ~10 points on 40 games are within noise.
 - `cgbatch.py files gamesPerOpp nOpp` real-engine test batches through the CodinGame API (token in `~/.config/codingame/token`, never committed). Results in `batch_*.log`, `cgbatch_results.jsonl`.
 - `logs/`, `logs3/` debug game logs vs top players; `analyze*.py`, `a*.py`, `timeline.py` analysis.
 - `Amadeus.cs`, `Referee.cs` original 2018 bot/referee by eulerscheZahl (gist).
+
+## Research attempt: Nash / regret matching at the root
+`MMCfg.J < 0` builds a payoff matrix over my top |J| moves x the opponent's top `nashC` replies and solves it with regret matching (RM+), then plays the most likely move of the average strategy. Local result vs v11 (maximin): R=30 48.6%, R=60 46.0% over 400 games, so no gain over plain maximin. Next idea worth real time: Decoupled UCT (SM-MCTS) with rollouts.

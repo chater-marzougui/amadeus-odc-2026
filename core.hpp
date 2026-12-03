@@ -342,7 +342,7 @@ static Act mineBot(const Graph& g, const State& s, int me, Rng& rng, const Cfg& 
 // ---------------------------------------------------------------------------------
 // Depth-1 minimax over a restricted move set (5/0, 4/1, 3/2 + optional spread), alpha-beta + killer replies
 // ---------------------------------------------------------------------------------
-struct MMCfg { W w; int K = 7; int maxSp = 2; double timeMs = 0; long long maxPairs = 40000; int J = 0; double lam = 0.3; double spb = 0; int spturns = 0; };
+struct MMCfg { W w; int K = 7; int maxSp = 2; double timeMs = 0; long long maxPairs = 40000; int J = 0; int nashC = 16; int nashIt = 300; double lam = 0.3; double spb = 0; int spturns = 0; };
 
 static void genMoves(const Graph& g, const State& s, int p, const vector<int>& top, vector<Act>& out, int maxSp, bool withSpread) {
     out.clear();
@@ -430,6 +430,29 @@ static Act mmBot(const Graph& g, const State& s, int me, Rng& rng, const MMCfg& 
         mprior.push_back({evalPair(mm[i], oo[oord[0]]), i});
     }
     sort(mprior.rbegin(), mprior.rend());
+    if (c.J < 0) {   // matrix game over top R x C, solved by regret matching (RM+), pick argmax of avg strategy
+        int R = min<int>(-c.J, mprior.size()), Cc = min<int>(c.nashC, oord.size());
+        vector<double> M(R * Cc, 0); int filled = R;
+        for (int a = 0; a < R && filled == R; a++) for (int b = 0; b < Cc; b++) {
+            M[a * Cc + b] = evalPair(mm[mprior[a].second], oo[oord[b]]);
+            if ((b & 7) == 7 && timeUp()) { filled = a; break; }
+        }
+        R = max(1, filled);
+        vector<double> rA(R, 0), rB(Cc, 0), sA(R, 0), pA(R), pB(Cc), uA(R), uB(Cc);
+        for (int it = 0; it < c.nashIt; it++) {
+            double tA = 0, tB = 0; for (double x : rA) tA += x; for (double x : rB) tB += x;
+            for (int a = 0; a < R; a++) pA[a] = tA > 0 ? rA[a] / tA : 1.0 / R;
+            for (int b = 0; b < Cc; b++) pB[b] = tB > 0 ? rB[b] / tB : 1.0 / Cc;
+            double vA = 0, vB = 0;
+            for (int a = 0; a < R; a++) { uA[a] = 0; for (int b = 0; b < Cc; b++) uA[a] += pB[b] * M[a * Cc + b]; vA += pA[a] * uA[a]; }
+            for (int b = 0; b < Cc; b++) { uB[b] = 0; for (int a = 0; a < R; a++) uB[b] -= pA[a] * M[a * Cc + b]; vB += pB[b] * uB[b]; }
+            for (int a = 0; a < R; a++) rA[a] = max(0.0, rA[a] + uA[a] - vA);
+            for (int b = 0; b < Cc; b++) rB[b] = max(0.0, rB[b] + uB[b] - vB);
+            for (int a = 0; a < R; a++) sA[a] += pA[a] * (it + 1);
+        }
+        int ba = 0; for (int a = 1; a < R; a++) if (sA[a] > sA[ba]) ba = a;
+        return mm[mprior[ba].second];
+    }
     if (c.J > 0) {   // blend of mean and worst case over the opponent's top J replies
         int J = min<int>(c.J, oord.size());
         double bestV = -1e18; int bestI = mprior[0].second; long long pr = 0;
