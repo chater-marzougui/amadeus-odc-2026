@@ -1,0 +1,33 @@
+submission_mm_v2.cpp vs rank1: LLLL
+submission_mm_v2.cpp vs rank2: LLDL
+submission_mm_v2.cpp vs rank3: LLLL
+submission_mm_v2.cpp vs rank4: LWLL
+submission_mm_v2.cpp vs rank5: WLDL
+submission_mm_v2.cpp vs rank6: LLLL
+submission_mm_v2.cpp vs rank7: DLLL
+submission_mm_v2.cpp vs rank8: LLLL
+submission_mm_v2.cpp vs rank9: FFFF
+submission_mm_v2.cpp vs rank10: LLLL
+== submission_mm_v2.cpp: 3.5/36 = 9.7%  failed=4
+submission_mm.cpp vs rank1: LLLL
+submission_mm.cpp vs rank2: LLLL
+submission_mm.cpp vs rank3: WLLL
+submission_mm.cpp vs rank4: LLLL
+submission_mm.cpp vs rank5: LLLL
+submission_mm.cpp vs rank6: LWLL
+submission_mm.cpp vs rank7: DWLL
+submission_mm.cpp vs rank8: LLWL
+submission_mm.cpp vs rank9: FFFF
+submission_mm.cpp vs rank10: LDLL
+== submission_mm.cpp: 5.0/36 = 13.9%  failed=4
+submission_tuned.cpp vs rank1: LLLL
+submission_tuned.cpp vs rank2: DLLL
+submission_tuned.cpp vs rank3: LLLL
+submission_tuned.cpp vs rank4: LLLL
+submission_tuned.cpp vs rank5: LLLL
+submission_tuned.cpp vs rank6: LLLL
+submission_tuned.cpp vs rank7: LLLL
+submission_tuned.cpp vs rank8: FFFF
+submission_tuned.cpp vs rank9: FFFF
+submission_tuned.cpp vs rank10: LLLL
+== submission_tuned.cpp: 0.5/32 = 1.6%  failed=8

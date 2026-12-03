@@ -1,0 +1,13 @@
+# compiled binaries
+imit
+sim
+s_*
+s12
+subm
+subt
+subv*
+dbg
+*.exe
+*.pkl
+team_*.cpp
+tc5

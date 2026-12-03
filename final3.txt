@@ -1,0 +1,1 @@
+mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=91.5136,opp=61.3438,vor=60.0000,tolw=6.8937,distinct=72.7444,lowtol=27.7776,pot=97.2967,k=0.7137,c=10.0679,units=43.4178,press=27.4305,choke=0.0000,endown=50.0000

@@ -1,0 +1,1 @@
+mm:own=20.0000,margin=1.5056,cap=4.9593,danger=30.5921,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=0.0000,pot=38.8953,k=0.4095,c=8.0306,units=30.6510,press=0.0000,spb=80,spturns=20

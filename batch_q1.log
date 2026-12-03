@@ -1,0 +1,44 @@
+submission_v4r.cpp vs rank1: LWLLL
+submission_v4r.cpp vs rank2: LLLWL
+submission_v4r.cpp vs rank3: LLLLL
+submission_v4r.cpp vs rank4: LDLLL
+submission_v4r.cpp vs rank5: LWLLL
+submission_v4r.cpp vs rank6: LLWLL
+submission_v4r.cpp vs rank7: LLLLL
+submission_v4r.cpp vs rank8: LLLLL
+submission_v4r.cpp vs rank9: WWLLW
+submission_v4r.cpp vs rank10: WDLLL
+== submission_v4r.cpp: 9.0/50 = 18.0%  failed=0
+submission_v6.cpp vs rank1: LLLLL
+submission_v6.cpp vs rank2: LLLLD
+submission_v6.cpp vs rank3: DLLLL
+submission_v6.cpp vs rank4: LLDLL
+submission_v6.cpp vs rank5: LLLLL
+submission_v6.cpp vs rank6: LWFFF
+submission_v6.cpp vs rank7: LLLLL
+submission_v6.cpp vs rank8: LDLLL
+submission_v6.cpp vs rank9: LLFFF
+submission_v6.cpp vs rank10: DLLLW
+== submission_v6.cpp: 4.5/44 = 10.2%  failed=6
+submission_v7.cpp vs rank1: LLLLL
+submission_v7.cpp vs rank2: LLLLL
+submission_v7.cpp vs rank3: LLDLL
+submission_v7.cpp vs rank4: LLLLL
+submission_v7.cpp vs rank5: LDLLL
+submission_v7.cpp vs rank6: FFFFF
+submission_v7.cpp vs rank7: LLLLL
+submission_v7.cpp vs rank8: LLLLL
+submission_v7.cpp vs rank9: FFFFF
+submission_v7.cpp vs rank10: LLLLL
+== submission_v7.cpp: 1.0/40 = 2.5%  failed=10
+submission_v8.cpp vs rank1: LLLLL
+submission_v8.cpp vs rank2: DLLLL
+submission_v8.cpp vs rank3: LWLLL
+submission_v8.cpp vs rank4: LWLLW
+submission_v8.cpp vs rank5: FFFFF
+submission_v8.cpp vs rank6: FFFFF
+submission_v8.cpp vs rank7: LLLLL
+submission_v8.cpp vs rank8: LLWDL
+submission_v8.cpp vs rank9: FFFFF
+submission_v8.cpp vs rank10: FFFFF
+== submission_v8.cpp: 5.0/30 = 16.7%  failed=20

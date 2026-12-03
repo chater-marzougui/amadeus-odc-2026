@@ -1,0 +1,102 @@
+start 0.206  mine:iters=800,own=100.0000,margin=6.0000,cap=4.0000,danger=30.0000,opp=20.0000,vor=8.0000,tolw=2.0000,distinct=12.0000,lowtol=15.0000,pot=0.0000,k=0.3000,c=4.0000,units=15.0000,press=10.0000
+gen 0 no (0.263 vs 0.306)
+gen 1 no (0.212 vs 0.256)
+gen 2 no (0.231 vs 0.369)
+gen 3 no (0.200 vs 0.200)
+gen 4 no (0.206 vs 0.237)
+gen 5 no (0.269 vs 0.294)
+gen 6 improved 0.256 (best-old 0.169): mine:iters=800,own=122.3511,margin=6.0000,cap=4.0000,danger=30.0000,opp=20.0000,vor=8.0000,tolw=2.0000,distinct=12.0000,lowtol=15.0000,pot=0.0000,k=0.3000,c=4.0000,units=15.0000,press=10.0000
+gen 7 no (0.263 vs 0.269)
+gen 8 no (0.275 vs 0.275)
+gen 9 improved 0.325 (best-old 0.306): mine:iters=800,own=28.1405,margin=6.0000,cap=4.0000,danger=30.0000,opp=20.0000,vor=8.0000,tolw=2.0000,distinct=12.0000,lowtol=15.0000,pot=0.0000,k=0.3000,c=4.0000,units=15.0000,press=10.0000
+gen 10 improved 0.287 (best-old 0.275): mine:iters=800,own=28.1405,margin=6.0000,cap=4.0000,danger=47.8306,opp=20.0000,vor=8.0000,tolw=2.0000,distinct=12.0000,lowtol=15.0000,pot=0.0000,k=0.3000,c=7.2940,units=15.0000,press=10.0000
+gen 11 no (0.362 vs 0.431)
+gen 12 improved 0.331 (best-old 0.281): mine:iters=800,own=28.1405,margin=6.0000,cap=4.0000,danger=47.8306,opp=20.0000,vor=8.0000,tolw=2.0000,distinct=12.0000,lowtol=15.0000,pot=23.4450,k=0.3000,c=7.2940,units=15.0000,press=10.0000
+gen 13 no (0.237 vs 0.331)
+gen 14 no (0.244 vs 0.319)
+gen 15 no (0.225 vs 0.319)
+gen 16 improved 0.350 (best-old 0.306): mine:iters=800,own=28.1405,margin=6.0000,cap=4.0000,danger=47.8306,opp=20.0000,vor=8.0000,tolw=2.0000,distinct=0.0000,lowtol=15.0000,pot=18.6367,k=0.3000,c=4.5008,units=15.0000,press=10.0000
+gen 17 no (0.250 vs 0.263)
+gen 18 no (0.188 vs 0.244)
+gen 19 improved 0.237 (best-old 0.219): mine:iters=800,own=28.1405,margin=4.2005,cap=4.0000,danger=47.8306,opp=20.0000,vor=8.0000,tolw=2.0000,distinct=0.0000,lowtol=15.0000,pot=18.6367,k=0.3000,c=4.5008,units=15.0000,press=10.0000
+gen 20 improved 0.331 (best-old 0.219): mine:iters=800,own=20.0000,margin=4.2005,cap=4.0000,danger=47.8306,opp=0.0000,vor=8.0000,tolw=2.0000,distinct=0.0000,lowtol=0.0000,pot=18.6367,k=0.3000,c=4.5008,units=15.0000,press=10.0000
+gen 21 no (0.281 vs 0.350)
+gen 22 improved 0.350 (best-old 0.344): mine:iters=800,own=20.0000,margin=4.2005,cap=4.0000,danger=47.8306,opp=0.0000,vor=8.0000,tolw=2.0000,distinct=0.0000,lowtol=19.6654,pot=18.6367,k=0.3000,c=4.5008,units=29.8427,press=14.0985
+gen 23 improved 0.438 (best-old 0.381): mine:iters=800,own=20.0000,margin=4.2005,cap=4.0000,danger=13.9789,opp=0.0000,vor=8.0000,tolw=2.0000,distinct=1.8278,lowtol=19.6654,pot=18.6367,k=0.3000,c=4.5008,units=29.8427,press=14.0985
+gen 24 improved 0.431 (best-old 0.425): mine:iters=800,own=20.0000,margin=4.2005,cap=4.0000,danger=13.9789,opp=0.0000,vor=8.0000,tolw=2.0000,distinct=4.0892,lowtol=19.6654,pot=38.4577,k=0.3000,c=4.5008,units=29.8427,press=14.0985
+gen 25 no (0.356 vs 0.381)
+gen 26 no (0.306 vs 0.481)
+gen 27 no (0.356 vs 0.406)
+gen 28 no (0.463 vs 0.475)
+gen 29 improved 0.438 (best-old 0.350): mine:iters=800,own=20.0000,margin=4.2005,cap=4.0000,danger=13.9789,opp=0.0000,vor=8.0000,tolw=2.0000,distinct=13.1079,lowtol=0.0000,pot=38.4577,k=0.3000,c=4.5008,units=29.8427,press=14.0985
+gen 30 no (0.406 vs 0.463)
+gen 31 improved 0.500 (best-old 0.494): mine:iters=800,own=20.0000,margin=4.2005,cap=4.7662,danger=13.9789,opp=0.0000,vor=8.0000,tolw=2.0000,distinct=13.1079,lowtol=0.0000,pot=38.4577,k=0.3000,c=4.5008,units=23.8640,press=9.1042
+gen 32 improved 0.425 (best-old 0.362): mine:iters=800,own=20.0000,margin=4.2005,cap=4.7662,danger=13.9789,opp=0.0000,vor=13.8785,tolw=2.0000,distinct=13.1079,lowtol=0.0000,pot=38.4577,k=0.0934,c=4.5008,units=23.8640,press=9.1042
+gen 33 improved 0.375 (best-old 0.350): mine:iters=800,own=114.5881,margin=4.2005,cap=4.7662,danger=0.0000,opp=0.0000,vor=13.8785,tolw=2.0000,distinct=13.1079,lowtol=0.0000,pot=38.4577,k=0.0934,c=4.5008,units=23.8640,press=9.1042
+gen 34 no (0.312 vs 0.388)
+gen 35 no (0.350 vs 0.356)
+gen 36 improved 0.400 (best-old 0.263): mine:iters=800,own=114.5881,margin=4.2005,cap=4.7662,danger=0.0000,opp=0.0000,vor=13.8785,tolw=4.5029,distinct=13.1079,lowtol=10.0262,pot=38.4577,k=0.0934,c=4.5008,units=23.8640,press=9.1042
+gen 37 no (0.281 vs 0.306)
+gen 38 improved 0.306 (best-old 0.231): mine:iters=800,own=114.5881,margin=4.2005,cap=4.7662,danger=0.0000,opp=0.0000,vor=13.8785,tolw=4.5029,distinct=13.1079,lowtol=24.0683,pot=35.2659,k=0.0934,c=4.5008,units=23.8640,press=9.1042
+gen 39 improved 0.287 (best-old 0.269): mine:iters=800,own=114.5881,margin=4.2005,cap=4.7662,danger=27.7733,opp=0.0000,vor=13.8785,tolw=4.5029,distinct=13.1079,lowtol=24.0683,pot=35.2659,k=0.0934,c=4.5008,units=23.8640,press=9.1042
+gen 40 improved 0.338 (best-old 0.300): mine:iters=800,own=114.5881,margin=4.2005,cap=4.7662,danger=27.7733,opp=0.0000,vor=13.8785,tolw=4.5029,distinct=23.4013,lowtol=24.0683,pot=35.2659,k=0.1189,c=4.5008,units=23.8640,press=9.1042
+gen 41 no (0.244 vs 0.306)
+gen 42 improved 0.263 (best-old 0.256): mine:iters=800,own=114.5881,margin=0.0000,cap=4.7662,danger=27.7733,opp=0.0000,vor=13.8785,tolw=4.5029,distinct=23.4013,lowtol=24.0683,pot=35.2659,k=0.1189,c=6.1869,units=23.8640,press=9.1042
+gen 43 no (0.344 vs 0.369)
+gen 44 no (0.300 vs 0.419)
+gen 45 no (0.269 vs 0.312)
+gen 46 no (0.225 vs 0.325)
+gen 47 no (0.300 vs 0.388)
+gen 48 no (0.269 vs 0.269)
+gen 49 improved 0.369 (best-old 0.338): mine:iters=800,own=47.2171,margin=0.0000,cap=4.9090,danger=27.7733,opp=0.0000,vor=13.8785,tolw=4.5029,distinct=23.4013,lowtol=24.0683,pot=35.2659,k=0.1189,c=6.1869,units=30.6510,press=9.1042
+gen 50 improved 0.412 (best-old 0.356): mine:iters=800,own=39.9708,margin=0.0000,cap=4.9090,danger=27.7733,opp=0.0000,vor=13.8785,tolw=4.5029,distinct=23.4013,lowtol=11.3664,pot=35.2659,k=0.1189,c=6.1869,units=30.6510,press=0.0000
+gen 51 improved 0.475 (best-old 0.388): mine:iters=800,own=39.9708,margin=0.0000,cap=4.9090,danger=31.8964,opp=0.0000,vor=25.6855,tolw=4.5029,distinct=23.4013,lowtol=11.3664,pot=35.2659,k=0.1189,c=6.1869,units=30.6510,press=0.0000
+gen 52 improved 0.425 (best-old 0.388): mine:iters=800,own=39.9708,margin=0.0000,cap=4.9090,danger=31.8964,opp=0.0000,vor=25.6855,tolw=4.5029,distinct=39.6583,lowtol=11.3664,pot=35.2659,k=0.1189,c=6.1869,units=30.6510,press=0.0000
+gen 53 improved 0.362 (best-old 0.325): mine:iters=800,own=39.9708,margin=0.0000,cap=4.9090,danger=31.8964,opp=0.0000,vor=35.3697,tolw=4.5029,distinct=39.6583,lowtol=11.3664,pot=35.2659,k=0.1189,c=6.1869,units=30.6510,press=0.0000
+gen 54 no (0.294 vs 0.325)
+gen 55 no (0.306 vs 0.356)
+gen 56 no (0.263 vs 0.306)
+gen 57 improved 0.356 (best-old 0.294): mine:iters=800,own=39.9708,margin=0.0000,cap=4.9593,danger=31.8964,opp=0.0000,vor=33.4873,tolw=4.5029,distinct=39.6583,lowtol=11.3664,pot=35.2659,k=0.3829,c=6.1869,units=30.6510,press=0.0000
+gen 58 no (0.294 vs 0.325)
+gen 59 no (0.319 vs 0.400)
+gen 60 no (0.281 vs 0.344)
+gen 61 no (0.269 vs 0.362)
+gen 62 no (0.325 vs 0.412)
+gen 63 no (0.163 vs 0.269)
+gen 64 no (0.144 vs 0.325)
+gen 65 improved 0.394 (best-old 0.356): mine:iters=800,own=20.0000,margin=0.0000,cap=4.9593,danger=31.8964,opp=0.0000,vor=33.4873,tolw=4.5029,distinct=39.6583,lowtol=0.2927,pot=35.2659,k=0.3829,c=6.1869,units=30.6510,press=0.0000
+gen 66 improved 0.256 (best-old 0.244): mine:iters=800,own=20.0000,margin=7.4306,cap=4.9593,danger=31.8964,opp=0.0000,vor=33.4873,tolw=4.5029,distinct=39.6583,lowtol=0.2927,pot=38.8953,k=0.3829,c=8.9010,units=30.6510,press=0.0000
+gen 67 no (0.300 vs 0.319)
+gen 68 no (0.206 vs 0.350)
+gen 69 improved 0.306 (best-old 0.281): mine:iters=800,own=20.0000,margin=7.4306,cap=4.9593,danger=31.8964,opp=0.0000,vor=33.4873,tolw=4.5029,distinct=39.6583,lowtol=0.0000,pot=38.8953,k=0.3829,c=8.9010,units=30.6510,press=0.0000
+gen 70 improved 0.306 (best-old 0.300): mine:iters=800,own=20.0000,margin=7.4306,cap=4.9593,danger=31.8964,opp=0.0000,vor=33.4873,tolw=4.5029,distinct=39.6583,lowtol=0.0000,pot=38.8953,k=0.3829,c=8.0306,units=30.6510,press=0.0000
+gen 71 no (0.338 vs 0.350)
+gen 72 improved 0.388 (best-old 0.256): mine:iters=800,own=20.0000,margin=1.5056,cap=4.9593,danger=31.8964,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=0.0000,pot=38.8953,k=0.3829,c=8.0306,units=30.6510,press=0.0000
+gen 73 improved 0.431 (best-old 0.356): mine:iters=800,own=20.0000,margin=1.5056,cap=4.9593,danger=30.5921,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=0.0000,pot=38.8953,k=0.4095,c=8.0306,units=30.6510,press=0.0000
+gen 74 no (0.350 vs 0.388)
+gen 75 improved 0.356 (best-old 0.263): mine:iters=800,own=20.0000,margin=1.5056,cap=4.9593,danger=30.5921,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.4095,c=10.8802,units=20.6912,press=0.0000
+gen 76 improved 0.362 (best-old 0.344): mine:iters=800,own=20.0000,margin=1.5056,cap=4.9593,danger=30.5921,opp=0.0000,vor=38.6580,tolw=7.0388,distinct=44.1038,lowtol=7.1968,pot=38.8953,k=0.4095,c=10.8802,units=20.6912,press=0.0000
+gen 77 no (0.281 vs 0.331)
+gen 78 improved 0.306 (best-old 0.294): mine:iters=800,own=25.3856,margin=1.5056,cap=4.9593,danger=30.5921,opp=0.0000,vor=38.6580,tolw=7.0388,distinct=44.1038,lowtol=7.1968,pot=38.8953,k=0.4095,c=10.8802,units=20.6912,press=0.0000
+gen 79 improved 0.325 (best-old 0.225): mine:iters=800,own=32.7815,margin=1.5056,cap=4.9593,danger=57.8457,opp=0.0000,vor=38.6580,tolw=7.0388,distinct=44.1038,lowtol=1.4048,pot=38.8953,k=0.4095,c=10.8802,units=20.6912,press=0.0000
+gen 80 no (0.287 vs 0.375)
+gen 81 no (0.319 vs 0.319)
+gen 82 improved 0.269 (best-old 0.263): mine:iters=800,own=32.7815,margin=1.5056,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=6.6209,distinct=44.1038,lowtol=1.4048,pot=38.8953,k=0.4095,c=10.8802,units=20.6912,press=0.0000
+gen 83 improved 0.294 (best-old 0.244): mine:iters=800,own=32.7815,margin=0.0000,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=6.6209,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.4095,c=10.8802,units=20.6912,press=0.0000
+gen 84 no (0.331 vs 0.331)
+gen 85 improved 0.319 (best-old 0.250): mine:iters=800,own=32.7815,margin=0.0000,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=6.6209,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.4095,c=8.0554,units=20.6912,press=0.0000
+gen 86 no (0.269 vs 0.300)
+gen 87 no (0.156 vs 0.369)
+gen 88 no (0.237 vs 0.369)
+gen 89 no (0.237 vs 0.237)
+gen 90 improved 0.344 (best-old 0.275): mine:iters=800,own=20.0000,margin=0.0000,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=6.6209,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.4095,c=8.0554,units=19.5841,press=0.0000
+gen 91 no (0.169 vs 0.275)
+gen 92 no (0.237 vs 0.237)
+gen 93 no (0.219 vs 0.287)
+gen 94 no (0.119 vs 0.263)
+gen 95 improved 0.275 (best-old 0.225): mine:iters=800,own=20.0000,margin=0.0000,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=1.8121,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.4095,c=8.0554,units=19.5841,press=0.0000
+gen 96 improved 0.275 (best-old 0.237): mine:iters=800,own=20.0000,margin=0.0000,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=1.8121,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.6823,c=8.0554,units=19.5841,press=0.0000
+gen 97 no (0.294 vs 0.294)
+gen 98 improved 0.263 (best-old 0.237): mine:iters=800,own=20.0000,margin=0.0000,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=1.8121,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.6823,c=8.0554,units=19.5841,press=4.5964
+gen 99 no (0.281 vs 0.281)
+FINAL mine:iters=800,own=20.0000,margin=0.0000,cap=4.0352,danger=57.8457,opp=0.0000,vor=38.6580,tolw=1.8121,distinct=44.1038,lowtol=0.0000,pot=38.8953,k=0.6823,c=8.0554,units=19.5841,press=4.5964

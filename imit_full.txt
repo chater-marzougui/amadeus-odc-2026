@@ -1,0 +1,2 @@
+learned (raw units, scaled so that own=20):
+own=20.000 ownEnd=78.926 margin=4.510 units=7.018 vor=17.652 danger=-22.974 opp=8.294 pot=67.876 press=41.318 waste=7.739 tolw=3.999 distinct=-1161.741 lowtol=-162.627 spbias=439.484 selfsp=90.218 stack5=935.783 

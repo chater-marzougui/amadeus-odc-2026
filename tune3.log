@@ -1,0 +1,252 @@
+start 0.244  mm:K=10,sp=3,own=20.0000,margin=1.5056,cap=4.9593,danger=30.5921,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=0.0000,pot=38.8953,k=0.4095,c=8.0306,units=30.6510,press=0.0000,choke=0.3000,endown=200.0000
+gen 0 improved 0.322 (best-old 0.278): mm:K=10,sp=3,own=20.0000,margin=1.5056,cap=4.9593,danger=25.8556,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=0.0000,pot=38.8953,k=0.4095,c=6.0983,units=30.6510,press=0.0000,choke=0.0000,endown=200.0000
+gen 1 no (0.222 vs 0.241)
+gen 2 no (0.294 vs 0.297)
+gen 3 improved 0.266 (best-old 0.256): mm:K=10,sp=3,own=20.0000,margin=1.5056,cap=4.9593,danger=25.8556,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=11.7557,pot=38.8953,k=0.4095,c=6.0983,units=30.6510,press=0.0000,choke=0.0000,endown=200.0000
+gen 4 no (0.256 vs 0.287)
+gen 5 improved 0.372 (best-old 0.362): mm:K=10,sp=3,own=20.0000,margin=1.5056,cap=4.9593,danger=25.8556,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=11.7557,pot=30.8355,k=0.4095,c=5.3722,units=30.6510,press=0.0000,choke=0.0000,endown=200.0000
+gen 6 no (0.250 vs 0.297)
+gen 7 no (0.300 vs 0.309)
+gen 8 no (0.300 vs 0.300)
+gen 9 no (0.278 vs 0.300)
+gen 10 improved 0.378 (best-old 0.309): mm:K=10,sp=3,own=20.0000,margin=1.5056,cap=4.9593,danger=25.8556,opp=0.0000,vor=33.4873,tolw=7.0388,distinct=39.6583,lowtol=11.7557,pot=30.8355,k=0.4095,c=5.3722,units=30.6510,press=21.2493,choke=0.0000,endown=200.0000
+gen 11 no (0.350 vs 0.372)
+gen 12 no (0.388 vs 0.391)
+gen 13 improved 0.384 (best-old 0.338): mm:K=10,sp=3,own=20.0000,margin=8.3512,cap=4.9593,danger=25.8556,opp=0.0000,vor=44.4746,tolw=7.0388,distinct=39.6583,lowtol=11.7557,pot=30.5084,k=0.4095,c=5.3722,units=30.6510,press=21.2493,choke=0.0000,endown=200.0000
+gen 14 improved 0.378 (best-old 0.341): mm:K=10,sp=3,own=20.0000,margin=8.3512,cap=4.9593,danger=25.8556,opp=0.0000,vor=44.4746,tolw=7.0388,distinct=39.4378,lowtol=11.7557,pot=30.5084,k=0.5282,c=5.3722,units=30.6510,press=21.2493,choke=0.0000,endown=200.0000
+gen 15 improved 0.394 (best-old 0.375): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=44.4746,tolw=7.0388,distinct=39.4378,lowtol=11.7557,pot=30.5084,k=0.5282,c=5.3722,units=30.6510,press=21.2493,choke=0.0000,endown=200.0000
+gen 16 no (0.303 vs 0.391)
+gen 17 improved 0.334 (best-old 0.312): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=44.4746,tolw=7.0388,distinct=39.4378,lowtol=11.7557,pot=30.5084,k=0.3108,c=5.3722,units=30.6510,press=21.2493,choke=0.0000,endown=200.0000
+gen 18 no (0.309 vs 0.334)
+gen 19 improved 0.331 (best-old 0.325): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=11.7557,pot=30.5084,k=0.3108,c=5.3722,units=30.6510,press=21.2493,choke=0.0000,endown=200.0000
+gen 20 no (0.356 vs 0.391)
+gen 21 no (0.291 vs 0.312)
+gen 22 no (0.250 vs 0.281)
+gen 23 no (0.303 vs 0.309)
+gen 24 no (0.344 vs 0.359)
+gen 25 no (0.341 vs 0.375)
+gen 26 no (0.325 vs 0.331)
+gen 27 improved 0.344 (best-old 0.341): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=30.5084,k=0.3108,c=5.3722,units=30.6510,press=21.2493,choke=0.1244,endown=200.0000
+gen 28 no (0.272 vs 0.338)
+gen 29 no (0.319 vs 0.338)
+gen 30 no (0.244 vs 0.303)
+gen 31 no (0.316 vs 0.366)
+gen 32 no (0.287 vs 0.319)
+gen 33 no (0.272 vs 0.309)
+gen 34 no (0.325 vs 0.369)
+gen 35 improved 0.341 (best-old 0.338): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=30.5084,k=0.2187,c=5.3722,units=30.6510,press=21.2493,choke=0.1244,endown=200.0000
+gen 36 improved 0.334 (best-old 0.322): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=30.5084,k=0.4011,c=5.3722,units=38.1706,press=21.2493,choke=0.1244,endown=200.0000
+gen 37 improved 0.372 (best-old 0.347): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=30.5084,k=0.4011,c=8.1888,units=38.1706,press=21.2493,choke=0.1244,endown=200.0000
+gen 38 no (0.291 vs 0.325)
+gen 39 improved 0.341 (best-old 0.328): mm:K=10,sp=3,own=20.0000,margin=10.4021,cap=4.9593,danger=25.8556,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=21.2493,choke=0.1244,endown=200.0000
+gen 40 no (0.388 vs 0.428)
+gen 41 no (0.388 vs 0.388)
+gen 42 improved 0.338 (best-old 0.334): mm:K=10,sp=3,own=20.0000,margin=7.2213,cap=4.9593,danger=25.8556,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=21.2493,choke=0.1244,endown=200.0000
+gen 43 improved 0.322 (best-old 0.303): mm:K=10,sp=3,own=20.0000,margin=7.2213,cap=6.7845,danger=15.5635,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=21.2493,choke=0.1244,endown=116.7228
+gen 44 no (0.312 vs 0.325)
+gen 45 no (0.291 vs 0.316)
+gen 46 no (0.269 vs 0.378)
+gen 47 no (0.353 vs 0.366)
+gen 48 no (0.300 vs 0.338)
+gen 49 improved 0.338 (best-old 0.300): mm:K=10,sp=3,own=20.0000,margin=7.2213,cap=6.9273,danger=15.5635,opp=0.0000,vor=40.8756,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=21.2493,choke=0.1244,endown=116.7228
+gen 50 no (0.322 vs 0.322)
+gen 51 improved 0.375 (best-old 0.359): mm:K=10,sp=3,own=20.0000,margin=7.2213,cap=6.9273,danger=15.5635,opp=0.0000,vor=42.5249,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=33.0563,choke=0.1244,endown=116.7228
+gen 52 no (0.369 vs 0.416)
+gen 53 improved 0.350 (best-old 0.328): mm:K=10,sp=3,own=20.0000,margin=7.2213,cap=6.9273,danger=39.7740,opp=0.0000,vor=42.5249,tolw=7.0388,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=33.0563,choke=0.1244,endown=116.7228
+gen 54 no (0.303 vs 0.372)
+gen 55 improved 0.350 (best-old 0.338): mm:K=10,sp=3,own=20.0000,margin=0.2171,cap=7.3775,danger=39.7740,opp=0.0000,vor=42.5249,tolw=2.6483,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=33.0563,choke=0.1244,endown=116.7228
+gen 56 improved 0.388 (best-old 0.372): mm:K=10,sp=3,own=20.0000,margin=0.2171,cap=7.3775,danger=39.7740,opp=0.0000,vor=49.4581,tolw=0.0000,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4011,c=8.1888,units=38.1706,press=33.0563,choke=0.0000,endown=116.7228
+gen 57 no (0.384 vs 0.416)
+gen 58 improved 0.459 (best-old 0.438): mm:K=10,sp=3,own=20.0000,margin=0.2171,cap=7.3775,danger=39.7740,opp=0.0000,vor=49.4581,tolw=0.0000,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4126,c=8.1888,units=38.1706,press=33.0563,choke=0.0000,endown=116.7228
+gen 59 improved 0.412 (best-old 0.388): mm:K=10,sp=3,own=20.0000,margin=0.2171,cap=6.4900,danger=39.7740,opp=0.0000,vor=49.4581,tolw=0.0000,distinct=39.4378,lowtol=4.5382,pot=49.0239,k=0.4126,c=8.1888,units=38.1706,press=33.0563,choke=0.0000,endown=116.7228
+gen 60 no (0.391 vs 0.403)
+gen 61 no (0.394 vs 0.419)
+gen 62 improved 0.359 (best-old 0.356): mm:K=10,sp=3,own=20.0000,margin=0.2171,cap=6.4900,danger=56.6217,opp=0.0000,vor=49.4581,tolw=0.0000,distinct=55.4115,lowtol=4.5382,pot=63.3761,k=0.4126,c=8.1888,units=38.1706,press=33.0563,choke=0.0000,endown=116.7228
+gen 63 no (0.422 vs 0.431)
+gen 64 improved 0.419 (best-old 0.366): mm:K=10,sp=3,own=20.0000,margin=0.0000,cap=6.4900,danger=56.6217,opp=0.0000,vor=49.4581,tolw=0.0000,distinct=55.4115,lowtol=4.5382,pot=63.3761,k=0.6788,c=8.1888,units=38.1706,press=33.0563,choke=0.0000,endown=116.7228
+gen 65 no (0.316 vs 0.400)
+gen 66 improved 0.431 (best-old 0.397): mm:K=10,sp=3,own=20.0000,margin=0.0000,cap=6.4900,danger=56.6217,opp=0.0000,vor=49.4581,tolw=0.0000,distinct=75.2265,lowtol=4.5382,pot=82.7625,k=0.6788,c=8.1888,units=38.1706,press=35.2339,choke=0.0000,endown=116.7228
+gen 67 no (0.341 vs 0.369)
+gen 68 no (0.362 vs 0.450)
+gen 69 no (0.362 vs 0.362)
+gen 70 no (0.419 vs 0.425)
+gen 71 no (0.419 vs 0.419)
+gen 72 no (0.359 vs 0.425)
+gen 73 improved 0.425 (best-old 0.419): mm:K=10,sp=3,own=20.0000,margin=0.0000,cap=6.4900,danger=56.6217,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=75.2265,lowtol=4.5382,pot=82.7625,k=0.6788,c=8.1888,units=38.1706,press=35.2339,choke=0.0532,endown=116.7228
+gen 74 no (0.309 vs 0.334)
+gen 75 improved 0.406 (best-old 0.394): mm:K=10,sp=3,own=20.0000,margin=0.0000,cap=6.4900,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=75.2265,lowtol=4.5382,pot=82.7625,k=0.6788,c=8.1888,units=38.1706,press=38.5680,choke=0.0532,endown=116.7228
+gen 76 improved 0.366 (best-old 0.356): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=6.4900,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=75.2265,lowtol=4.5382,pot=82.7625,k=0.8138,c=8.1888,units=38.1706,press=38.5680,choke=0.0532,endown=116.7228
+gen 77 improved 0.428 (best-old 0.422): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=6.4900,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=73.6493,lowtol=4.5382,pot=82.7625,k=0.8138,c=8.1888,units=38.1706,press=38.5680,choke=0.0532,endown=116.7228
+gen 78 no (0.356 vs 0.369)
+gen 79 improved 0.425 (best-old 0.409): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=6.4900,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=80.0000,lowtol=4.5382,pot=82.7625,k=0.8138,c=8.1888,units=39.3384,press=38.5680,choke=0.0532,endown=116.7228
+gen 80 no (0.416 vs 0.441)
+gen 81 no (0.397 vs 0.406)
+gen 82 no (0.353 vs 0.362)
+gen 83 no (0.381 vs 0.394)
+gen 84 improved 0.416 (best-old 0.412): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=6.4900,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=80.0000,lowtol=23.5037,pot=82.7625,k=0.8138,c=8.1888,units=39.3384,press=38.5680,choke=0.0532,endown=116.7228
+gen 85 no (0.447 vs 0.519)
+gen 86 improved 0.472 (best-old 0.456): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=6.4900,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=68.3187,lowtol=23.5037,pot=87.5677,k=0.8138,c=8.1888,units=39.3384,press=38.5680,choke=0.0532,endown=116.7228
+gen 87 no (0.291 vs 0.369)
+gen 88 no (0.391 vs 0.419)
+gen 89 no (0.394 vs 0.416)
+gen 90 no (0.394 vs 0.416)
+gen 91 no (0.416 vs 0.416)
+gen 92 no (0.406 vs 0.406)
+gen 93 no (0.388 vs 0.422)
+gen 94 no (0.388 vs 0.434)
+gen 95 no (0.381 vs 0.381)
+gen 96 no (0.353 vs 0.362)
+gen 97 no (0.422 vs 0.459)
+gen 98 no (0.447 vs 0.459)
+gen 99 no (0.422 vs 0.431)
+gen 100 no (0.412 vs 0.422)
+gen 101 no (0.359 vs 0.384)
+gen 102 improved 0.438 (best-old 0.416): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=4.3894,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=68.3187,lowtol=23.5037,pot=87.5677,k=0.8138,c=8.1888,units=50.4552,press=38.5680,choke=0.0532,endown=116.7228
+gen 103 improved 0.381 (best-old 0.378): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=4.3894,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=68.3187,lowtol=29.3871,pot=87.5677,k=0.9090,c=8.1888,units=50.4552,press=38.5680,choke=0.0532,endown=116.7228
+gen 104 no (0.438 vs 0.438)
+gen 105 no (0.359 vs 0.362)
+gen 106 no (0.375 vs 0.394)
+gen 107 improved 0.450 (best-old 0.431): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=68.3187,lowtol=29.3871,pot=87.5677,k=0.9090,c=8.1888,units=50.4552,press=38.5680,choke=0.0532,endown=116.7228
+gen 108 improved 0.447 (best-old 0.419): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.0000,distinct=50.1595,lowtol=29.3871,pot=87.5677,k=0.9090,c=9.6357,units=50.4552,press=38.5680,choke=0.0532,endown=116.7228
+gen 109 no (0.291 vs 0.331)
+gen 110 no (0.372 vs 0.409)
+gen 111 no (0.325 vs 0.391)
+gen 112 improved 0.388 (best-old 0.362): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.1654,distinct=50.1595,lowtol=29.3871,pot=87.5677,k=0.9090,c=9.6357,units=50.4552,press=45.8130,choke=0.0532,endown=116.7228
+gen 113 no (0.319 vs 0.338)
+gen 114 no (0.272 vs 0.303)
+gen 115 improved 0.416 (best-old 0.409): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.1654,distinct=50.1595,lowtol=29.3871,pot=87.5677,k=0.7496,c=9.6357,units=50.4552,press=45.8130,choke=0.0532,endown=116.7228
+gen 116 no (0.341 vs 0.359)
+gen 117 no (0.338 vs 0.341)
+gen 118 no (0.375 vs 0.419)
+gen 119 improved 0.416 (best-old 0.403): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.1654,distinct=50.1595,lowtol=29.3871,pot=87.5677,k=0.7496,c=9.6357,units=50.4552,press=45.8130,choke=0.0000,endown=116.7228
+gen 120 no (0.253 vs 0.409)
+gen 121 no (0.344 vs 0.366)
+gen 122 no (0.338 vs 0.366)
+gen 123 no (0.384 vs 0.394)
+gen 124 no (0.334 vs 0.350)
+gen 125 no (0.372 vs 0.378)
+gen 126 improved 0.294 (best-old 0.287): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=0.1654,distinct=50.1595,lowtol=29.3871,pot=94.2902,k=0.7496,c=9.6357,units=50.4552,press=45.8130,choke=0.0000,endown=116.7228
+gen 127 improved 0.359 (best-old 0.331): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=1.8539,distinct=50.1595,lowtol=29.3871,pot=94.2902,k=0.7496,c=8.6590,units=50.4552,press=45.8130,choke=0.0000,endown=116.7228
+gen 128 no (0.391 vs 0.400)
+gen 129 no (0.406 vs 0.406)
+gen 130 no (0.400 vs 0.400)
+gen 131 improved 0.366 (best-old 0.338): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=48.9363,tolw=1.8539,distinct=50.1595,lowtol=29.3871,pot=100.0000,k=0.8918,c=8.6590,units=50.4552,press=45.8130,choke=0.0000,endown=116.7228
+gen 132 no (0.422 vs 0.422)
+gen 133 improved 0.422 (best-old 0.416): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=87.1527,opp=0.0000,vor=57.5499,tolw=1.8539,distinct=50.1595,lowtol=29.3871,pot=100.0000,k=0.8918,c=8.6590,units=50.4552,press=36.4921,choke=0.0000,endown=116.7228
+gen 134 improved 0.334 (best-old 0.328): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=58.0599,opp=0.0000,vor=57.5499,tolw=1.8539,distinct=50.1595,lowtol=29.3871,pot=100.0000,k=0.6363,c=8.6590,units=50.4552,press=36.4921,choke=0.0000,endown=116.7228
+gen 135 improved 0.366 (best-old 0.350): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=58.0599,opp=0.0000,vor=57.5499,tolw=0.0000,distinct=50.1595,lowtol=29.3871,pot=100.0000,k=0.6363,c=8.6590,units=50.4552,press=36.4921,choke=0.0000,endown=116.7228
+gen 136 no (0.381 vs 0.428)
+gen 137 no (0.369 vs 0.375)
+gen 138 no (0.372 vs 0.375)
+gen 139 improved 0.319 (best-old 0.312): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=5.1295,danger=58.0599,opp=0.0000,vor=57.5499,tolw=0.0000,distinct=50.1595,lowtol=21.0988,pot=100.0000,k=0.6363,c=8.6590,units=50.4552,press=28.5810,choke=0.0000,endown=116.7228
+gen 140 improved 0.369 (best-old 0.347): mm:K=10,sp=3,own=20.0000,margin=2.5854,cap=3.9773,danger=58.0599,opp=0.0000,vor=57.5499,tolw=0.0000,distinct=50.1595,lowtol=21.0988,pot=100.0000,k=0.8736,c=8.6590,units=50.4552,press=28.5810,choke=0.0000,endown=116.7228
+gen 141 improved 0.344 (best-old 0.322): mm:K=10,sp=3,own=20.0000,margin=8.4263,cap=3.9773,danger=58.0599,opp=0.0000,vor=57.5499,tolw=0.0000,distinct=50.1595,lowtol=21.0988,pot=100.0000,k=0.9684,c=8.6590,units=50.4552,press=28.5810,choke=0.0000,endown=116.7228
+gen 142 no (0.294 vs 0.312)
+gen 143 improved 0.369 (best-old 0.319): mm:K=10,sp=3,own=20.0000,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=57.5499,tolw=0.0000,distinct=50.1595,lowtol=21.0988,pot=100.0000,k=0.9684,c=8.6590,units=50.4552,press=38.7162,choke=0.0000,endown=116.7228
+gen 144 no (0.444 vs 0.453)
+gen 145 no (0.431 vs 0.456)
+gen 146 no (0.291 vs 0.300)
+gen 147 improved 0.366 (best-old 0.322): mm:K=10,sp=3,own=20.0000,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=58.9879,tolw=0.0000,distinct=50.1595,lowtol=21.0988,pot=84.6106,k=0.9684,c=8.6590,units=50.4552,press=38.7162,choke=0.0000,endown=116.7228
+gen 148 no (0.381 vs 0.403)
+gen 149 no (0.378 vs 0.397)
+gen 150 no (0.350 vs 0.350)
+gen 151 no (0.372 vs 0.422)
+gen 152 no (0.356 vs 0.366)
+gen 153 no (0.366 vs 0.384)
+gen 154 no (0.338 vs 0.356)
+gen 155 improved 0.350 (best-old 0.309): mm:K=10,sp=3,own=20.0000,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=58.9879,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=1.2417,c=8.6590,units=50.4552,press=38.7162,choke=0.0000,endown=116.7228
+gen 156 no (0.341 vs 0.341)
+gen 157 no (0.344 vs 0.347)
+gen 158 improved 0.381 (best-old 0.375): mm:K=10,sp=3,own=64.7871,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=58.9879,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.9416,c=8.6590,units=50.4552,press=38.7162,choke=0.0000,endown=116.7228
+gen 159 improved 0.331 (best-old 0.316): mm:K=10,sp=3,own=64.7871,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=59.6499,tolw=1.1931,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6654,c=8.6590,units=50.4552,press=38.7162,choke=0.0000,endown=116.7228
+gen 160 improved 0.416 (best-old 0.384): mm:K=10,sp=3,own=64.7871,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6654,c=8.6590,units=50.4552,press=38.7162,choke=0.0000,endown=116.7228
+gen 161 improved 0.369 (best-old 0.331): mm:K=10,sp=3,own=64.7871,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6654,c=8.6590,units=60.0000,press=38.7162,choke=0.0000,endown=116.7228
+gen 162 no (0.422 vs 0.456)
+gen 163 no (0.322 vs 0.322)
+gen 164 no (0.362 vs 0.369)
+gen 165 no (0.316 vs 0.316)
+gen 166 improved 0.300 (best-old 0.287): mm:K=10,sp=3,own=64.7871,margin=8.5066,cap=5.3246,danger=58.0599,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6654,c=8.6590,units=51.4438,press=38.7162,choke=0.0000,endown=50.0000
+gen 167 no (0.281 vs 0.353)
+gen 168 no (0.306 vs 0.344)
+gen 169 no (0.359 vs 0.359)
+gen 170 no (0.309 vs 0.341)
+gen 171 no (0.272 vs 0.272)
+gen 172 no (0.350 vs 0.353)
+gen 173 improved 0.384 (best-old 0.328): mm:K=10,sp=3,own=64.7871,margin=15.7805,cap=5.3246,danger=58.0599,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=51.4438,press=38.7162,choke=0.0000,endown=50.0000
+gen 174 no (0.356 vs 0.356)
+gen 175 improved 0.263 (best-old 0.256): mm:K=10,sp=3,own=64.7871,margin=15.7805,cap=4.3895,danger=58.0599,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=51.4438,press=38.7162,choke=0.0000,endown=50.0000
+gen 176 improved 0.312 (best-old 0.272): mm:K=10,sp=3,own=64.7871,margin=15.7805,cap=2.6434,danger=88.5121,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=51.4438,press=38.7162,choke=0.0000,endown=50.0000
+gen 177 no (0.344 vs 0.356)
+gen 178 no (0.391 vs 0.397)
+gen 179 improved 0.344 (best-old 0.319): mm:K=10,sp=3,own=64.7871,margin=15.7805,cap=2.6434,danger=88.5121,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=50.1595,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 180 no (0.347 vs 0.347)
+gen 181 no (0.247 vs 0.272)
+gen 182 no (0.372 vs 0.378)
+gen 183 no (0.281 vs 0.344)
+gen 184 no (0.312 vs 0.312)
+gen 185 improved 0.341 (best-old 0.334): mm:K=10,sp=3,own=64.7871,margin=15.7805,cap=2.6434,danger=88.5121,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=44.2045,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 186 improved 0.303 (best-old 0.294): mm:K=10,sp=3,own=64.7871,margin=12.0400,cap=2.6434,danger=88.5121,opp=0.0000,vor=59.6499,tolw=0.0000,distinct=44.2045,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 187 improved 0.344 (best-old 0.316): mm:K=10,sp=3,own=64.7871,margin=12.0400,cap=2.6434,danger=88.5121,opp=0.0000,vor=59.6499,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 188 no (0.347 vs 0.362)
+gen 189 improved 0.316 (best-old 0.306): mm:K=10,sp=3,own=64.7871,margin=12.0400,cap=3.4298,danger=88.5121,opp=12.2126,vor=59.6499,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.6868,c=9.1728,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 190 no (0.356 vs 0.366)
+gen 191 no (0.322 vs 0.353)
+gen 192 no (0.309 vs 0.319)
+gen 193 no (0.312 vs 0.341)
+gen 194 no (0.394 vs 0.409)
+gen 195 improved 0.306 (best-old 0.297): mm:K=10,sp=3,own=64.7871,margin=12.0400,cap=3.4298,danger=88.5121,opp=12.2126,vor=59.6499,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.7372,c=9.1728,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 196 no (0.297 vs 0.366)
+gen 197 no (0.366 vs 0.366)
+gen 198 no (0.303 vs 0.328)
+gen 199 improved 0.394 (best-old 0.369): mm:K=10,sp=3,own=64.7871,margin=13.4443,cap=3.4298,danger=88.5121,opp=12.2126,vor=59.6499,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.7372,c=8.2189,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 200 no (0.359 vs 0.366)
+gen 201 no (0.347 vs 0.362)
+gen 202 no (0.412 vs 0.412)
+gen 203 no (0.353 vs 0.356)
+gen 204 improved 0.319 (best-old 0.309): mm:K=10,sp=3,own=64.7871,margin=13.4443,cap=3.4298,danger=88.5121,opp=12.2126,vor=49.5335,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.0542,c=8.2189,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 205 no (0.338 vs 0.350)
+gen 206 improved 0.287 (best-old 0.272): mm:K=10,sp=3,own=64.7871,margin=8.6568,cap=3.4298,danger=88.5121,opp=18.9813,vor=49.5335,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.0542,c=8.2189,units=54.1785,press=38.7162,choke=0.0000,endown=50.0000
+gen 207 improved 0.359 (best-old 0.334): mm:K=10,sp=3,own=64.7871,margin=8.6568,cap=3.4298,danger=88.5121,opp=18.9813,vor=49.5335,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.3673,c=8.2189,units=54.1785,press=38.7162,choke=0.0000,endown=50.0000
+gen 208 no (0.322 vs 0.338)
+gen 209 improved 0.312 (best-old 0.306): mm:K=10,sp=3,own=64.7871,margin=8.6568,cap=3.4298,danger=88.5121,opp=18.9813,vor=49.5335,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=93.4808,k=0.3673,c=8.2189,units=60.0000,press=38.7162,choke=0.0000,endown=50.0000
+gen 210 improved 0.400 (best-old 0.384): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=88.5121,opp=18.9813,vor=49.5335,tolw=1.6955,distinct=59.8609,lowtol=29.8978,pot=100.0000,k=0.3673,c=8.2189,units=60.0000,press=25.5031,choke=0.0000,endown=50.0000
+gen 211 improved 0.334 (best-old 0.309): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=88.5121,opp=18.9813,vor=49.5335,tolw=1.6955,distinct=79.6033,lowtol=29.8978,pot=100.0000,k=0.3673,c=8.2189,units=60.0000,press=25.5031,choke=0.0000,endown=50.0000
+gen 212 improved 0.316 (best-old 0.291): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=88.5121,opp=18.9813,vor=49.5335,tolw=1.6955,distinct=79.6033,lowtol=29.8978,pot=100.0000,k=0.3673,c=8.2189,units=54.1780,press=25.5031,choke=0.0000,endown=50.0000
+gen 213 improved 0.450 (best-old 0.391): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=88.5121,opp=45.9897,vor=49.5335,tolw=1.6955,distinct=80.0000,lowtol=29.8978,pot=100.0000,k=0.3673,c=8.2189,units=54.1780,press=25.5031,choke=0.0000,endown=50.0000
+gen 214 no (0.312 vs 0.322)
+gen 215 improved 0.353 (best-old 0.325): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=88.5121,opp=56.2808,vor=49.5335,tolw=1.6955,distinct=80.0000,lowtol=36.0463,pot=100.0000,k=0.3966,c=8.2189,units=54.1780,press=25.5031,choke=0.0000,endown=50.0000
+gen 216 improved 0.309 (best-old 0.284): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=102.8386,opp=56.2808,vor=49.5335,tolw=1.6955,distinct=80.0000,lowtol=36.0463,pot=100.0000,k=0.3966,c=8.2189,units=54.1780,press=25.5031,choke=0.0413,endown=50.0000
+gen 217 no (0.316 vs 0.369)
+gen 218 no (0.297 vs 0.303)
+gen 219 no (0.303 vs 0.303)
+gen 220 improved 0.281 (best-old 0.266): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=102.8386,opp=56.2808,vor=49.5335,tolw=1.6955,distinct=80.0000,lowtol=36.0463,pot=99.9219,k=0.3966,c=8.2189,units=54.1780,press=25.5031,choke=0.0413,endown=50.0000
+gen 221 improved 0.303 (best-old 0.272): mm:K=10,sp=3,own=64.7871,margin=13.7579,cap=3.4298,danger=102.8386,opp=56.2808,vor=49.5335,tolw=1.6955,distinct=80.0000,lowtol=36.0463,pot=99.9219,k=0.3966,c=10.0135,units=54.1780,press=25.5031,choke=0.0000,endown=50.0000
+gen 222 no (0.322 vs 0.344)
+gen 223 improved 0.319 (best-old 0.309): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=102.8386,opp=56.2808,vor=49.5335,tolw=1.6955,distinct=65.1232,lowtol=36.0463,pot=99.9219,k=0.3966,c=10.0135,units=39.5288,press=25.5031,choke=0.0000,endown=50.0000
+gen 224 no (0.294 vs 0.359)
+gen 225 no (0.250 vs 0.306)
+gen 226 improved 0.312 (best-old 0.287): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=102.8386,opp=56.2808,vor=49.5335,tolw=1.6955,distinct=71.3682,lowtol=39.6876,pot=99.9219,k=0.3966,c=10.0135,units=39.5288,press=19.2320,choke=0.0000,endown=50.0000
+gen 227 improved 0.347 (best-old 0.312): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=74.1062,opp=56.2808,vor=49.5335,tolw=0.0000,distinct=71.3682,lowtol=39.6876,pot=100.0000,k=0.3966,c=10.0135,units=39.5288,press=19.2320,choke=0.0000,endown=50.0000
+gen 228 improved 0.284 (best-old 0.278): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=74.1062,opp=56.2808,vor=49.5335,tolw=4.0917,distinct=71.3682,lowtol=39.6876,pot=100.0000,k=0.3966,c=10.0135,units=39.5288,press=19.2320,choke=0.0000,endown=50.0000
+gen 229 no (0.300 vs 0.322)
+gen 230 no (0.263 vs 0.284)
+gen 231 improved 0.316 (best-old 0.287): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=74.1062,opp=56.2808,vor=49.5335,tolw=4.0917,distinct=71.3682,lowtol=39.6876,pot=100.0000,k=0.3966,c=10.0135,units=39.5288,press=27.6367,choke=0.0000,endown=50.0000
+gen 232 no (0.331 vs 0.331)
+gen 233 no (0.225 vs 0.284)
+gen 234 no (0.303 vs 0.375)
+gen 235 improved 0.244 (best-old 0.194): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=108.0859,opp=56.2808,vor=49.5335,tolw=4.0917,distinct=71.3682,lowtol=44.9482,pot=100.0000,k=0.3966,c=6.7718,units=39.5288,press=27.6367,choke=0.0000,endown=50.0000
+gen 236 improved 0.334 (best-old 0.316): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=108.0859,opp=56.2808,vor=49.5335,tolw=4.0917,distinct=80.0000,lowtol=44.9482,pot=100.0000,k=0.3966,c=6.7718,units=39.5288,press=27.6367,choke=0.0000,endown=50.0000
+gen 237 improved 0.319 (best-old 0.278): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=108.0859,opp=56.2808,vor=49.5335,tolw=5.4544,distinct=80.0000,lowtol=44.9482,pot=100.0000,k=0.7137,c=6.7718,units=39.5288,press=27.6367,choke=0.0000,endown=50.0000
+gen 238 no (0.331 vs 0.338)
+gen 239 no (0.216 vs 0.263)
+gen 240 improved 0.278 (best-old 0.269): mm:K=10,sp=3,own=60.4944,margin=13.7579,cap=3.4298,danger=108.0859,opp=56.2808,vor=49.5335,tolw=5.4544,distinct=80.0000,lowtol=44.9482,pot=97.2967,k=0.7137,c=6.7718,units=39.5288,press=27.6367,choke=0.0000,endown=50.0000
+gen 241 no (0.228 vs 0.278)
+gen 242 improved 0.278 (best-old 0.247): mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=108.0859,opp=56.2808,vor=49.5335,tolw=5.4544,distinct=67.3827,lowtol=44.9482,pot=97.2967,k=0.7137,c=10.0679,units=39.5288,press=27.6367,choke=0.0000,endown=50.0000
+gen 243 improved 0.300 (best-old 0.281): mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=108.0859,opp=56.2808,vor=49.5335,tolw=5.4544,distinct=67.3827,lowtol=44.9482,pot=97.2967,k=0.7137,c=10.0679,units=38.4318,press=27.6367,choke=0.0000,endown=50.0000
+gen 244 no (0.256 vs 0.263)
+gen 245 no (0.325 vs 0.328)
+gen 246 improved 0.306 (best-old 0.287): mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=91.5136,opp=56.2808,vor=49.5335,tolw=5.4544,distinct=67.3827,lowtol=27.7776,pot=97.2967,k=0.7137,c=10.0679,units=38.4318,press=27.6367,choke=0.0000,endown=50.0000
+gen 247 improved 0.306 (best-old 0.303): mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=91.5136,opp=56.2808,vor=59.5567,tolw=5.4544,distinct=55.3193,lowtol=27.7776,pot=97.2967,k=0.7137,c=10.0679,units=43.4178,press=27.6367,choke=0.0000,endown=50.0000
+gen 248 improved 0.256 (best-old 0.241): mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=91.5136,opp=56.2808,vor=60.0000,tolw=5.4544,distinct=55.3193,lowtol=27.7776,pot=97.2967,k=0.7137,c=10.0679,units=43.4178,press=27.4305,choke=0.0000,endown=50.0000
+gen 249 improved 0.303 (best-old 0.269): mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=91.5136,opp=61.3438,vor=60.0000,tolw=6.8937,distinct=72.7444,lowtol=27.7776,pot=97.2967,k=0.7137,c=10.0679,units=43.4178,press=27.4305,choke=0.0000,endown=50.0000
+FINAL mm:K=10,sp=3,own=60.4944,margin=20.2770,cap=3.4298,danger=91.5136,opp=61.3438,vor=60.0000,tolw=6.8937,distinct=72.7444,lowtol=27.7776,pot=97.2967,k=0.7137,c=10.0679,units=43.4178,press=27.4305,choke=0.0000,endown=50.0000
