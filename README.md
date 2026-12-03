@@ -44,3 +44,9 @@ Differences under ~10 points on 40 games are within noise.
 
 ## Research attempt: Nash / regret matching at the root
 `MMCfg.J < 0` builds a payoff matrix over my top |J| moves x the opponent's top `nashC` replies and solves it with regret matching (RM+), then plays the most likely move of the average strategy. Local result vs v11 (maximin): R=30 48.6%, R=60 46.0% over 400 games, so no gain over plain maximin. Next idea worth real time: Decoupled UCT (SM-MCTS) with rollouts.
+
+## Ladder battle analysis of v11 (59 ranked games, final 27.55, rank 180/567)
+`ladder.py` downloads the ranked battles, `lad2.py` summarises them.
+- 38 wins / 59; losses are mostly blowouts (0-48, 1-39, 6-43): once behind, we collapse.
+- Opponents spread about twice as often as we do late in the game (55% vs 27% of turns in blowouts, 44% vs 12% in other losses, 44% vs 16% even in our wins).
+- A flat spread bonus (`spbias`, v13) did NOT fix it: 3.5/30 = 11.7% vs top 10 (v11: 23.8%). The depth-1 search cannot see the multi-turn value of spreading; this needs a deeper search (SM-MCTS / decoupled UCT with rollouts).

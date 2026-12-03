@@ -1,0 +1,25 @@
+game 934775517
+options: seed=618866204
+agents:
+  0 Raisin Menthe (agent_id 6964342, rank 213)
+  1 FromScratch (agent_id 6963143, rank 548)
+frame 0
+frame 1 agent 0
+  stdout: 7
+      7
+      7
+      7
+      7
+      7
+frame 2 agent 1
+  referee: ¤RED¤invalid input. Expected 'planet index | NONE' but found 'AUCUN'§RED§
+  stdout: 2
+      10
+      12
+      6
+      8
+      AUCUN
+result
+  scores: 0=2 1=-1
+  ranking (agent indexes, winner first): 0 1
+  tooltips: frame 2: $1: invalid action

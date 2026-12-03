@@ -1,0 +1,19 @@
+game 934775406
+options: seed=178715521
+agents:
+  0 Robcode </> (agent_id 6964297)
+  1 Raisin Menthe (agent_id 6964342, rank 214)
+frame 0
+frame 1 agent 0
+  referee: ¤RED¤Timeout: the program did not provide 6 input lines in due time... $0 will no longer be active in this game.§RED§
+frame 2 agent 1
+  stdout: 2
+      2
+      2
+      2
+      2
+      2
+result
+  scores: 0=-1 1=5
+  ranking (agent indexes, winner first): 1 0
+  tooltips: frame 2: $0: timeout!

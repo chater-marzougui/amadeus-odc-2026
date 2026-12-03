@@ -1,0 +1,360 @@
+game 934778861
+options: seed=791653481
+agents:
+  0 Raisin Menthe (agent_id 6964342, rank 213)
+  1 TheCod3rs (agent_id 6962991, rank 347)
+frame 0
+frame 1 agent 0
+  stdout: 11
+      12
+      12
+      12
+      12
+      11
+frame 2 agent 1
+  stdout: 10
+      10
+      12
+      12
+      12
+      10
+frame 3 agent 0
+  stdout: 15
+      15
+      15
+      15
+      15
+      15
+frame 4 agent 1
+  stdout: 0
+      2
+      12
+      12
+      12
+      NONE
+frame 5 agent 0
+  stdout: 1
+      3
+      14
+      16
+      24
+      NONE
+frame 6 agent 1
+  stdout: 8
+      15
+      15
+      15
+      15
+      NONE
+frame 7 agent 0
+  stdout: 15
+      15
+      15
+      15
+      15
+      NONE
+frame 8 agent 1
+  stdout: 15
+      15
+      19
+      22
+      22
+      NONE
+frame 9 agent 0
+  stdout: 22
+      22
+      22
+      20
+      20
+      NONE
+frame 10 agent 1
+  stdout: 15
+      19
+      22
+      22
+      23
+      NONE
+frame 11 agent 0
+  stdout: 22
+      22
+      22
+      15
+      15
+      NONE
+frame 12 agent 1
+  stdout: 17
+      17
+      21
+      21
+      22
+      15
+frame 13 agent 0
+  stdout: 21
+      21
+      19
+      19
+      19
+      NONE
+frame 14 agent 1
+  stdout: 15
+      21
+      22
+      24
+      24
+      NONE
+frame 15 agent 0
+  stdout: 24
+      24
+      22
+      22
+      22
+      NONE
+frame 16 agent 1
+  stdout: 17
+      21
+      21
+      21
+      22
+      21
+frame 17 agent 0
+  stdout: 17
+      17
+      17
+      13
+      13
+      NONE
+frame 18 agent 1
+  stdout: 14
+      14
+      17
+      24
+      24
+      NONE
+frame 19 agent 0
+  stdout: 9
+      18
+      23
+      14
+      14
+      NONE
+frame 20 agent 1
+  stdout: 14
+      14
+      17
+      17
+      17
+      NONE
+frame 21 agent 0
+  stdout: 17
+      17
+      14
+      14
+      14
+      NONE
+frame 22 agent 1
+  stdout: 12
+      12
+      12
+      14
+      14
+      NONE
+frame 23 agent 0
+  stdout: 12
+      12
+      22
+      22
+      22
+      NONE
+frame 24 agent 1
+  stdout: 11
+      11
+      11
+      11
+      24
+      NONE
+frame 25 agent 0
+  stdout: 15
+      11
+      11
+      11
+      11
+      15
+frame 26 agent 1
+  stdout: 11
+      11
+      11
+      12
+      12
+      NONE
+frame 27 agent 0
+  stdout: 12
+      12
+      12
+      14
+      14
+      NONE
+frame 28 agent 1
+  stdout: 11
+      14
+      15
+      15
+      15
+      NONE
+frame 29 agent 0
+  stdout: 11
+      11
+      11
+      15
+      15
+      17
+frame 30 agent 1
+  stdout: 11
+      11
+      11
+      12
+      12
+      NONE
+frame 31 agent 0
+  stdout: 11
+      11
+      11
+      11
+      11
+      NONE
+frame 32 agent 1
+  stdout: 11
+      11
+      11
+      11
+      11
+      NONE
+frame 33 agent 0
+  stdout: 12
+      12
+      12
+      21
+      21
+      NONE
+frame 34 agent 1
+  stdout: 10
+      10
+      10
+      10
+      10
+      NONE
+frame 35 agent 0
+  stdout: 12
+      12
+      23
+      23
+      23
+      NONE
+frame 36 agent 1
+  stdout: 2
+      2
+      2
+      2
+      2
+      NONE
+frame 37 agent 0
+  stdout: 18
+      18
+      18
+      18
+      18
+      NONE
+frame 38 agent 1
+  stdout: 4
+      4
+      4
+      4
+      4
+      NONE
+frame 39 agent 0
+  stdout: 24
+      24
+      24
+      21
+      21
+      NONE
+frame 40 agent 1
+  stdout: 2
+      2
+      2
+      2
+      2
+      NONE
+frame 41 agent 0
+  stdout: 24
+      24
+      24
+      22
+      22
+      NONE
+frame 42 agent 1
+  stdout: 4
+      4
+      4
+      4
+      4
+      NONE
+frame 43 agent 0
+  stdout: 10
+      10
+      10
+      23
+      23
+      NONE
+frame 44 agent 1
+  stdout: 4
+      4
+      4
+      4
+      4
+      2
+frame 45 agent 0
+  stdout: 10
+      10
+      10
+      10
+      10
+      NONE
+frame 46 agent 1
+  stdout: 10
+      10
+      10
+      10
+      10
+      10
+frame 47 agent 0
+  stdout: 10
+      10
+      10
+      10
+      10
+      NONE
+frame 48 agent 1
+  stdout: 10
+      10
+      10
+      10
+      10
+      4
+frame 49 agent 0
+  stdout: 10
+      10
+      10
+      10
+      10
+      NONE
+frame 50 agent 1
+  summary: ¤RED¤Max rounds reached§RED§
+  stdout: 2
+      2
+      2
+      2
+      2
+      4
+result
+  scores: 0=19 1=5
+  ranking (agent indexes, winner first): 0 1

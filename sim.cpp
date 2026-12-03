@@ -118,7 +118,7 @@ static bool setParam(W& w, Cfg& c, const string& k, double v) {
     if (k == "J" || k == "NC" || k == "K" || k == "sp" || k == "pairs") return true;
     if (k == "own") w.own = v; else if (k == "margin") w.margin = v; else if (k == "cap") w.cap = v;
     else if (k == "danger") w.danger = v; else if (k == "opp") w.opp = v; else if (k == "vor") w.vor = v;
-    else if (k == "tolw") w.tolw = v; else if (k == "distinct") w.distinct = v; else if (k == "lowtol") w.lowtol = v; else if (k == "pot") w.pot = v; else if (k == "units") w.units = v; else if (k == "press") w.press = v; else if (k == "waste") w.waste = v; else if (k == "choke") w.choke = v; else if (k == "endt") w.endt = v; else if (k == "endown") w.endown = v; else if (k == "k") w.k = v; else if (k == "c") w.c = v;
+    else if (k == "tolw") w.tolw = v; else if (k == "distinct") w.distinct = v; else if (k == "lowtol") w.lowtol = v; else if (k == "pot") w.pot = v; else if (k == "units") w.units = v; else if (k == "press") w.press = v; else if (k == "waste") w.waste = v; else if (k == "spbias") w.spbias = v; else if (k == "selfsp") w.selfsp = v; else if (k == "choke") w.choke = v; else if (k == "endt") w.endt = v; else if (k == "endown") w.endown = v; else if (k == "k") w.k = v; else if (k == "c") w.c = v;
     else if (k == "K" || k == "sp" || k == "pairs") {} else if (k == "iters") c.iters = (int)v; else if (k == "rounds") c.rounds = (int)v;
     else return false;
     return true;
