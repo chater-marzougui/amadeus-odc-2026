@@ -115,6 +115,7 @@ static Graph genMap(Rng& r, int forceN = 0) {
 typedef function<Act(const Graph&, const State&, int, Rng&)> BotFn;
 
 static bool setParam(W& w, Cfg& c, const string& k, double v) {
+    if (k[0] == 'm' && k[1] == 'c') return true;
     if (k == "J" || k == "NC" || k == "K" || k == "sp" || k == "pairs") return true;
     if (k == "own") w.own = v; else if (k == "margin") w.margin = v; else if (k == "cap") w.cap = v;
     else if (k == "danger") w.danger = v; else if (k == "opp") w.opp = v; else if (k == "vor") w.vor = v;
@@ -142,7 +143,7 @@ static BotFn makeBot(const string& spec) {
     if (name == "mm") {
         MMCfg mc; mc.w = cfg.w; stringstream s2(params); string tk;
         while (getline(s2, tk, ',')) { size_t e = tk.find('='); if (e == string::npos) continue; string k = tk.substr(0, e); double v = atof(tk.c_str() + e + 1);
-            if (k == "K") mc.K = (int)v; else if (k == "J") mc.J = (int)v; else if (k == "NC") mc.nashC = (int)v; else if (k == "sp") mc.maxSp = (int)v; else if (k == "pairs") mc.maxPairs = (long long)v; }
+            if (k == "K") mc.K = (int)v; else if (k == "J") mc.J = (int)v; else if (k == "mcR") mc.mcR = (int)v; else if (k == "mcC") mc.mcC = (int)v; else if (k == "mcH") mc.mcH = (int)v; else if (k == "mcI") mc.mcIters = (int)v; else if (k == "mcE") mc.mcC0 = v; else if (k == "mcS") mc.mcScale = v; else if (k == "NC") mc.nashC = (int)v; else if (k == "sp") mc.maxSp = (int)v; else if (k == "pairs") mc.maxPairs = (long long)v; }
         return [mc](const Graph& g, const State& s, int me, Rng& r) { return mmBot(g, s, me, r, mc); };
     }
     if (name == "mine") return [cfg](const Graph& g, const State& s, int me, Rng& r) { return mineBot(g, s, me, r, cfg); };

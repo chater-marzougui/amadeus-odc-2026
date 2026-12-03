@@ -342,7 +342,7 @@ static Act mineBot(const Graph& g, const State& s, int me, Rng& rng, const Cfg& 
 // ---------------------------------------------------------------------------------
 // Depth-1 minimax over a restricted move set (5/0, 4/1, 3/2 + optional spread), alpha-beta + killer replies
 // ---------------------------------------------------------------------------------
-struct MMCfg { W w; int K = 7; int maxSp = 2; double timeMs = 0; long long maxPairs = 40000; int J = 0; int nashC = 16; int nashIt = 300; double lam = 0.3; double spb = 0; int spturns = 0; };
+struct MMCfg { W w; int K = 7; int maxSp = 2; double timeMs = 0; long long maxPairs = 40000; int J = 0; int nashC = 16; int nashIt = 300; double lam = 0.3; double spb = 0; int spturns = 0; int mcR = 0, mcC = 6, mcH = 3, mcIters = 2000; double mcC0 = 0.5, mcScale = 300; };
 
 static void genMoves(const Graph& g, const State& s, int p, const vector<int>& top, vector<Act>& out, int maxSp, bool withSpread) {
     out.clear();
@@ -430,6 +430,41 @@ static Act mmBot(const Graph& g, const State& s, int me, Rng& rng, const MMCfg& 
         mprior.push_back({evalPair(mm[i], oo[oord[0]]), i});
     }
     sort(mprior.rbegin(), mprior.rend());
+    if (c.mcR > 0) {   // decoupled UCT at the root with short rollouts
+        int R = min<int>(c.mcR, mprior.size()), Cc = min<int>(c.mcC, oord.size());
+        vector<double> sA(R, 0), sB(Cc, 0); vector<int> nA(R, 0), nB(Cc, 0); int N = 0;
+        // prior: maximin value seeds each arm with one virtual visit
+        auto pol = [&](const State& t, int p) {
+            int q = 1 - p; Act a; int bi = -1; double bs = -1e18;
+            for (int i = 0; i < g.n; i++) {
+                if (!canReach(g, t, p, i)) continue;
+                int d = t.u[p][i] - t.u[q][i];
+                double v = d > 0 ? -50 - d : 100 + d;
+                if (-d > 4) v -= 200;
+                int fl = 0; for (int nb : g.adj[i]) if (t.u[p][nb] <= t.u[q][nb] && t.u[p][nb] + 1 > t.u[q][nb]) fl++;
+                v += 6 * fl + rng.f() * 8;
+                if (v > bs) { bs = v; bi = i; }
+            }
+            if (bi < 0) { for (int k = 0; k < 5; k++) a.p[k] = 0; return a; }
+            for (int k = 0; k < 5; k++) a.p[k] = bi;
+            int fl = 0; for (int nb : g.adj[bi]) if (t.u[p][nb] <= t.u[q][nb] && t.u[p][nb] + 1 > t.u[q][nb]) fl++;
+            if (fl >= 2) a.sp = bi;
+            return a;
+        };
+        double scale = c.mcScale; double v0 = evalState(g, s, me, w);
+        while (c.timeMs > 0 ? !timeUp() : N < c.mcIters) {
+            int bi = 0, bj = 0; double bv = -1e18, bw = -1e18;
+            for (int a = 0; a < R; a++) { double u = nA[a] == 0 ? 1e9 - a : sA[a] / nA[a] + c.mcC0 * sqrt(log(N + 1.0) / nA[a]); if (u > bv) { bv = u; bi = a; } }
+            for (int b = 0; b < Cc; b++) { double u = nB[b] == 0 ? 1e9 - b : -sB[b] / nB[b] + c.mcC0 * sqrt(log(N + 1.0) / nB[b]); if (u > bw) { bw = u; bj = b; } }
+            State t = s; const Act& A = mm[mprior[bi].second]; const Act& B = oo[oord[bj]];
+            if (me == 0) stepFast(g, t, A, B); else stepFast(g, t, B, A);
+            for (int h = 0; h < c.mcH && t.turn < g.n; h++) { Act x = pol(t, 0), y = pol(t, 1); sanitize(g, t, 0, x); sanitize(g, t, 1, y); stepFast(g, t, x, y); }
+            double v = tanh((evalState(g, t, me, w) - v0) / scale);
+            sA[bi] += v; nA[bi]++; sB[bj] += v; nB[bj]++; N++;
+        }
+        int best = 0; for (int a = 1; a < R; a++) if (nA[a] > nA[best]) best = a;
+        return mm[mprior[best].second];
+    }
     if (c.J < 0) {   // matrix game over top R x C, solved by regret matching (RM+), pick argmax of avg strategy
         int R = min<int>(-c.J, mprior.size()), Cc = min<int>(c.nashC, oord.size());
         vector<double> M(R * Cc, 0); int filled = R;

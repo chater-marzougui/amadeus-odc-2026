@@ -50,3 +50,6 @@ Differences under ~10 points on 40 games are within noise.
 - 38 wins / 59; losses are mostly blowouts (0-48, 1-39, 6-43): once behind, we collapse.
 - Opponents spread about twice as often as we do late in the game (55% vs 27% of turns in blowouts, 44% vs 12% in other losses, 44% vs 16% even in our wins).
 - A flat spread bonus (`spbias`, v13) did NOT fix it: 3.5/30 = 11.7% vs top 10 (v11: 23.8%). The depth-1 search cannot see the multi-turn value of spreading; this needs a deeper search (SM-MCTS / decoupled UCT with rollouts).
+
+## Decoupled UCT at the root (`MMCfg.mcR > 0`)
+Top mcR of my moves x top mcC opponent replies, UCB1 per side, rollouts of mcH turns with a greedy+spread policy, leaf = tanh((evalState - rootEval)/mcScale). Local vs v11 (120 games each): 35-42% for H=0..4, 400-4000 iterations, exploration 0.1-0.5. Worse than maximin; the rollout policy is too weak. A stronger rollout policy and deeper tree are needed before this pays off.
